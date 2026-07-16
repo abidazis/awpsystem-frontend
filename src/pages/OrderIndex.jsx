@@ -88,7 +88,7 @@ export default function OrderIndex() {
             {loading ? (
                 <p>Memuat data orderan...</p>
             ) : (
-                <table border="1" cellPadding="10" cellSpacing="0" style={{ width: '100%', textAlign: 'left', borderCollapse: 'collapse' }}>
+                <table cellPadding="15">
                     <thead>
                         <tr style={{ backgroundColor: '#f2f2f2' }}>
                             <th>No</th>

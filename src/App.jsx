@@ -4,6 +4,7 @@ import Dashboard from './pages/Dashboard';
 import OrderIndex from './pages/OrderIndex';
 import OrderCreate from './pages/OrderCreate';
 import FinanceIndex from './pages/FinanceIndex';
+import FinanceCreate from './pages/FinanceCreate';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
 
           {/* Menu Rekap Keuangan */}
           <Route path="/finance" element={<FinanceIndex />} />
+          <Route path="/finance/create" element={<FinanceCreate />} />
         </Routes>
       </Layout>
     </BrowserRouter>
